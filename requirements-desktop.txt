@@ -1,0 +1,9 @@
+PyQt6==6.8.1
+PyQt6-Qt6==6.8.2
+pyserial>=3.5
+numpy
+opencv-python
+# Windows ortamında dlib ve face_recognition kurulumu için conda-forge (kiosk-face ortamı) önerilir:
+# conda install -c conda-forge dlib face_recognition
+dlib
+face_recognition

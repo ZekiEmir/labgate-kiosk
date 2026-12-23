@@ -1,0 +1,17 @@
+app_data/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.db
+**/*.db-*
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.csv
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
